@@ -1,0 +1,27 @@
+MAP MAKER 634 1.1
+A map editor for RuneScape caches of revision 634
+
+
+HOW TO START
+
+  1. Take everything out of this zip first (right click it, "Extract All").
+  2. Open the folder "Map maker 634" and double click "Map maker 634".
+     Windows may say that it does not know the program. It says that about
+     every program that is not signed: press "More info", then "Run anyway".
+  3. Press "Load cache" and choose the file main_file_cache.dat2 in the folder
+     of your 634 cache.
+  4. Press "New map" and start to build.
+
+  You need nothing else. Java is in the folder already.
+  The other file, "Map maker 634 1.1.jar", is the same program for a computer
+  that has Java 21, also with Linux or a Mac.
+
+
+GOOD TO KNOW
+
+  - Your cache is only read. Your maps go into a copy of it.
+  - Your maps are kept in the folder "Map maker 634" in your own user folder.
+    A new version finds them there, so you can delete the old program.
+  - Everything is explained in the program: press "How to use".
+  - Something is wrong? Press "About", then "Report a problem". That makes one
+    file that you can send to who gave you the map maker.

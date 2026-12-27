@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" data-revision="667">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map maker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f5b83d'/%3E%3Cpath d='M4 25l8-13 5 7 4-5 7 11z' fill='%23241a03'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home" hidden></main>
+<div id="editor" hidden>
+  <div id="tabs" role="tablist" aria-label="Open maps"></div><div id="top"></div><nav id="rail" aria-label="Tools"></nav>
+  <div id="stage"><canvas id="view" tabindex="0" aria-label="The map in 3D"></canvas><div id="tags"></div><div id="split" hidden></div><div id="loading"></div><div id="banner" hidden></div><div id="mini"></div><div id="hint"></div><div id="where"></div></div>
+  <aside id="panel"></aside>
+</div>
+<div id="toasts"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
